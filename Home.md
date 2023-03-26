@@ -6,11 +6,16 @@ Privacy:
 -Personal information!
 
 
-our bot doesn't intrest with your discord id or anything other! So don't be scared! the user's privacy is best for us!
+our bot doesn't intrest with your discord ID or anything other! So don't be scared! the user's privacy is best for us!
 
 -Server İnformation
 
 Our bot also not intrest in that way,so no need to be scared, but if you don't follow terms of service,we just will leave
+
+
+-Storage:
+
+So,we don't storage people's ID or personel account ınformation, so no need to be scared!, Even we storage,we won't use it for bad things, no need to be worry!
 
 Policy: 
 
