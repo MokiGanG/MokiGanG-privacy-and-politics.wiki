@@ -3,7 +3,14 @@ Welcome to the MokiGanG-privacy-and-politics!
 
 Privacy: 
 
+-Personal information!
+
+
 our bot doesn't intrest with your discord id or anything other! So don't be scared! the user's privacy is best for us!
+
+-Server İnformation
+
+Our bot also not intrest in that way,so no need to be scared, but if you don't follow terms of service,we just will leave
 
 Policy: 
 
