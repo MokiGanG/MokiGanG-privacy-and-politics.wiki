@@ -1,4 +1,4 @@
-Welcome to the MokiGanG-privacy-and-policy
+Welcome to the MokiGanD-privacy-and-policy
 
 
 Privacy: 
