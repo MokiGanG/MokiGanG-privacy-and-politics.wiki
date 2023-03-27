@@ -33,4 +33,9 @@ Were using bot website's like bot.gg and ofcourse, Discordsunucu,these servers h
 
 About codes,half of them made by light codes, thanks for Support but i can say most of the codes and the bot's self is made by @moki#1337.
 
+-Bot Moderating System
+
+Yeah,we have a moderating System,thats allows admin's to ban/kick or mute user's but if you give that permission to a bad person,and that person use our bot to destroy server, its not our buisness, its your fault!!
+
+
 Thats all, we can update that in future.
