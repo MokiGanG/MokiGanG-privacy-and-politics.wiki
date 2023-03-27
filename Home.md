@@ -28,3 +28,9 @@ it can be upload in future.
 -bot's advertising
 
 Were using bot website's like bot.gg and ofcourse, Discordsunucu,these servers helping us to advertising our bot! Ofcourse you can invite our bot when you see in a server.
+
+-Codes
+
+About codes,half of them made by light codes, thanks for Support but i can say most of the codes and the bot's self is made by @moki#1337.
+
+Thats all, we can update that in future.
